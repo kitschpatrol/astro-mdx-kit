@@ -25,6 +25,8 @@ peerDependencyRules:
 permissions:
   '@kitschpatrol/shared-config':
     skills: true
+  modern-web-guidance:
+    skills: [modern-web-guidance]
   tsdown:
     skills: true
 publicHoistPattern:

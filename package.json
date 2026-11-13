@@ -93,6 +93,7 @@
 		"@types/unist": "^3.0.3",
 		"astro": "^7.4.7",
 		"bumpp": "^12.3.0",
+		"modern-web-guidance": "^1.0.0",
 		"node-addon-api": "^8.9.2",
 		"node-gyp": "^13.1.0",
 		"publint": "^0.3.25",
