@@ -209,7 +209,6 @@ describe('resolveAutoImportAttributes', () => {
 			{
 				fromProp: 'src',
 				toProp: 'srcDark',
-				// eslint-disable-next-line unicorn/no-useless-undefined -- testing explicit undefined return from transform
 				transform: () => undefined,
 			},
 		]
