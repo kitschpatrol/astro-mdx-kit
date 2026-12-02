@@ -57,7 +57,6 @@ export const tldrawDarkImport: AutoImportEntry = {
 	to: 'srcDark',
 	transform(path: string) {
 		if (!TLDRAW_EXTENSION_REGEX.test(path)) {
-			// eslint-disable-next-line unicorn/no-useless-undefined
 			return undefined
 		}
 

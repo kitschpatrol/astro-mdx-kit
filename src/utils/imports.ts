@@ -190,7 +190,7 @@ export type AssetImporter = {
 	 * Register an asset import and return the local identifier that references
 	 * the imported module.
 	 */
-	addAssetImport(assetPath: string): string
+	addAssetImport: (assetPath: string) => string
 }
 
 /**

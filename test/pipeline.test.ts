@@ -7,7 +7,7 @@
 import type { Root } from 'mdast'
 import type { MdxJsxFlowElement, MdxJsxTextElement } from 'mdast-util-mdx-jsx'
 import type { MdxjsEsm } from 'mdast-util-mdxjs-esm'
-import { createMarkdownProcessor } from '@astrojs/markdown-remark'
+import { unified as astroUnified } from '@astrojs/markdown-remark'
 import remarkParse from 'remark-parse'
 import { unified } from 'unified'
 import { visit } from 'unist-util-visit'
@@ -214,9 +214,9 @@ describe('plain Markdown files', () => {
 	})
 
 	it('renders .md files cleanly through the Astro markdown processor', async () => {
-		const processor = await createMarkdownProcessor({
+		const processor = await astroUnified({
 			remarkPlugins: [[remarkMdxKitPlugin, options]],
-		})
+		}).createRenderer({})
 		const result = await processor.render('# Title\n\n![Alt](./photo.jpg)\nA caption.\n', {
 			fileURL: new URL('docs/page.md', import.meta.url),
 		})
