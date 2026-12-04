@@ -5,6 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [0.8.1] - 2026-12-04
+
+### Fixed
+
+- Preserve literal `{` characters in headings rendered by Astro’s unified processor by updating `@astrojs/markdown-remark`.
+- Preserve the contents of nested `<style>` and `<script>` elements during MDX optimization on both Astro Markdown processors.
+- Correct escaping in raw Markdown image captions and directive labels by updating `mdast-util-to-markdown`.
+
+### Documentation
+
+- Update the README’s contributing guidance to document `chagent`, link to the changelog, and simplify the wording on unsolicited pull requests.
+
+### Maintenance
+
+- Raise the minimum versions of the `satteri` parser, `lognow`, and the Markdown and HTML serialization utilities to newer patch releases.
+- Update pnpm to 12.26.0 and `chagent` to 0.9, and refresh Astro, tsdown, Vitest, and ESTree types for development.
+- Adopt shared-config 8.15, remove redundant lint overrides, and migrate the Markdown pipeline test to Astro’s `unified().createRenderer()` API.
+- Add the `modern-web-guidance` skill to the development workspace.
+- Remove the stale `chagent` release-age exemption, the `@astrojs/astro2tsx` dependency workaround, and the explicit `unrs-resolver` build approval.
+- Refresh the GitHub Actions used for CI, release publishing, repository metadata sync, and automated dependency updates.
+
 ## [0.8.0] - 2026-11-07
 
 ### Changed
@@ -220,3 +243,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.7.0]: https://github.com/kitschpatrol/astro-mdx-kit/compare/v0.6.0...v0.7.0
 [0.7.1]: https://github.com/kitschpatrol/astro-mdx-kit/compare/v0.7.0...v0.7.1
 [0.8.0]: https://github.com/kitschpatrol/astro-mdx-kit/compare/v0.7.1...v0.8.0
+[0.8.1]: https://github.com/kitschpatrol/astro-mdx-kit/compare/v0.8.0...v0.8.1
