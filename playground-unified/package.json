@@ -22,9 +22,9 @@
 		"@astrojs/markdown-remark": "^7.3.10",
 		"@astrojs/mdx": "^8.1.6",
 		"@types/node": "~24.13.6",
-		"astro": "^7.4.13",
+		"astro": "^7.4.14",
 		"astro-mdx-kit": "link:..",
-		"poptab": "^1.2.3",
+		"poptab": "^1.2.4",
 		"sharp": "^0.35.6",
 		"shx": "^0.4.0"
 	},
