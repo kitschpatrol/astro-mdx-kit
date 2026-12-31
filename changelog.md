@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [0.8.2] - 2026-12-31
+
+### Changed
+
+- **Breaking:** Raise the minimum supported Astro version from 7.4.7 to 7.5.0, keeping Astro an optional peer dependency.
+
+### Documentation
+
+- Update the README’s prerequisites to specify Astro 7.5.0 or later.
+
+### Maintenance
+
+- Update `@astrojs/markdown-remark` to 7.4.0, `@astrojs/markdown-satteri` to 0.5.1, and `lognow` to 0.9.1, and refresh `mdast-util-to-markdown`, `unified`, and `vfile`.
+- Update pnpm to 12.31.0 and `chagent` to 0.11, and refresh Astro, tsdown, `node-gyp`, and `modern-web-guidance` for development.
+- Adopt shared-config 8.16, remove the Knip exception for `modern-web-guidance`, and derive the integration test mock’s parameter type from Astro’s `astro:config:setup` hook.
+- Use pnpm peer dependency overrides to accommodate Starlight’s older `@astrojs/markdown-satteri` dependency and retain the ESLint 10 workaround for `eslint-plugin-jsx-a11y`.
+- Simplify image unwrapping and handling of missing Sätteri child nodes, and remove redundant type assertions from whitespace checks.
+- Use `git merge-base --is-ancestor` to verify release tags against the default branch and update `github-action-release-changelog` to 3.0.1.
+
 ## [0.8.1] - 2026-12-04
 
 ### Fixed
@@ -244,3 +263,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [0.7.1]: https://github.com/kitschpatrol/astro-mdx-kit/compare/v0.7.0...v0.7.1
 [0.8.0]: https://github.com/kitschpatrol/astro-mdx-kit/compare/v0.7.1...v0.8.0
 [0.8.1]: https://github.com/kitschpatrol/astro-mdx-kit/compare/v0.8.0...v0.8.1
+[0.8.2]: https://github.com/kitschpatrol/astro-mdx-kit/compare/v0.8.1...v0.8.2
