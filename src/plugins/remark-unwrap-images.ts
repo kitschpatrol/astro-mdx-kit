@@ -59,9 +59,7 @@ export function unwrapImagesTransform(tree: Root, options?: RemarkUnwrapImagesOp
  * Works with both native MDAST `image` nodes and MDX JSX elements produced by
  * element overrides (e.g. `<Picture>`).
  */
-export const remarkMdxKitUnwrapImages: Plugin<[RemarkUnwrapImagesOptions?], Root> = (options) => {
-	const resolvedOptions = options ?? {}
-	return (tree: Root) => {
-		unwrapImagesTransform(tree, resolvedOptions)
+export const remarkMdxKitUnwrapImages: Plugin<[RemarkUnwrapImagesOptions?], Root> =
+	(options) => (tree: Root) => {
+		unwrapImagesTransform(tree, options)
 	}
-}

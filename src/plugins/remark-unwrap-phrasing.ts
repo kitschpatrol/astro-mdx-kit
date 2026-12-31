@@ -28,9 +28,7 @@ export function unwrapPhrasingContentTransform(tree: Root): void {
 		}
 
 		const parent = node as Parent
-		const meaningful = parent.children.filter(
-			(child) => !isWhitespaceText(child as { type: string; value?: string }),
-		)
+		const meaningful = parent.children.filter((child) => !isWhitespaceText(child))
 
 		if (meaningful.length !== 1) {
 			return

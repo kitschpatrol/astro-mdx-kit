@@ -35,9 +35,7 @@ export function isImageLike(
  * whitespace-only text nodes.
  */
 export function isStandaloneImage(paragraph: Parent, names: ReadonlySet<string>): boolean {
-	const meaningful = paragraph.children.filter(
-		(child) => !isWhitespaceText(child as { type: string; value?: string }),
-	)
+	const meaningful = paragraph.children.filter((child) => !isWhitespaceText(child))
 
 	return (
 		meaningful.length === 1 && isImageLike(meaningful[0] as { name?: string; type: string }, names)

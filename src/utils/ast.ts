@@ -22,8 +22,8 @@ export function isWhitespaceText(node: { type: string; value?: string }): boolea
  * `undefined` instead of `[]` for childless nodes, even though the static mdast
  * types declare `children` as always present.
  */
-export function lazyChildren<T>(children: T[] | undefined): T[] {
-	return children ?? []
+export function lazyChildren<T>(children: T[] = []): T[] {
+	return children
 }
 
 /**

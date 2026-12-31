@@ -69,8 +69,8 @@ export type AutoImportEntry =
 			/** Prop name to set the imported module on (e.g., `'srcDark'`). */
 			to: string
 			/**
-			 * Transform the import path before generating the import. Return
-			 * `undefined` to skip.
+			 * Transform the import path before generating the import. Return `undefined`
+			 * to skip.
 			 */
 			transform?: (path: string) => string | undefined
 	  }
@@ -130,8 +130,8 @@ export type CaptionConfig = 'children' | 'figure' | CaptionPropConfig
  * Configuration for extracting a directive's `[label]` / `[content]` into a
  * named prop.
  *
- * - `string`: Extract as plain text and pass as that prop name. `label: 'title'`
- *   → `<Component title="Label text" />`
+ * - `string`: Extract as plain text and pass as that prop name. `label:
+ *   'title'` → `<Component title="Label text" />`
  * - `{ prop, format? }`: Extract with a specific serialization format.
  *
  * Works for all directive types:

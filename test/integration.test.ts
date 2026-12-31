@@ -1,6 +1,6 @@
-/* eslint-disable ts/consistent-type-assertions -- mock Astro hook params cannot satisfy full type */
 /* eslint-disable ts/no-empty-function */
 
+import type { AstroIntegration } from 'astro'
 import { unified } from '@astrojs/markdown-remark'
 import { satteri } from '@astrojs/markdown-satteri'
 import { afterEach, describe, expect, it, vi } from 'vitest'
@@ -16,6 +16,9 @@ const existingPlugin = () => {}
  * `config.markdown.processor` and `logger` are exercised by our integration.
  */
 function createMockHookParams(processor: unknown, onWarn: (message: string) => void = noop) {
+	type ConfigSetupParameters = Parameters<
+		NonNullable<AstroIntegration['hooks']['astro:config:setup']>
+	>[0]
 	return {
 		addClientDirective: noop,
 		addDevToolbarApp: noop,
@@ -38,7 +41,7 @@ function createMockHookParams(processor: unknown, onWarn: (message: string) => v
 			warn: onWarn,
 		},
 		updateConfig: noop,
-	} as never
+	} as unknown as ConfigSetupParameters
 }
 
 describe('mdxKit integration', () => {

@@ -61,17 +61,17 @@
 		"test": "vitest run"
 	},
 	"dependencies": {
-		"@astrojs/markdown-remark": "^7.3.10",
-		"@astrojs/markdown-satteri": "^0.4.10",
+		"@astrojs/markdown-remark": "^7.4.0",
+		"@astrojs/markdown-satteri": "^0.5.1",
 		"@types/mdast": "^4.0.4",
 		"hast-util-from-html": "^2.1.0",
 		"hast-util-to-html": "^9.0.7",
-		"lognow": "^0.8.10",
+		"lognow": "^0.9.1",
 		"mdast-util-directive": "^3.2.1",
 		"mdast-util-mdx-jsx": "^3.2.2",
 		"mdast-util-mdxjs-esm": "^2.0.1",
 		"mdast-util-to-hast": "^13.2.2",
-		"mdast-util-to-markdown": "^2.2.5",
+		"mdast-util-to-markdown": "^2.2.6",
 		"mdast-util-to-string": "^4.0.0",
 		"micromark-extension-directive": "^4.0.0",
 		"pele": "^1.13.0",
@@ -79,39 +79,39 @@
 		"remark-directive": "^4.0.0",
 		"remark-sectionize": "^2.1.0",
 		"satteri": "^0.11.7",
-		"unified": "^11.0.5",
+		"unified": "^11.0.6",
 		"unist-util-visit": "^5.2.0",
-		"vfile": "^6.0.3"
+		"vfile": "^6.0.4"
 	},
 	"devDependencies": {
 		"@arethetypeswrong/core": "^0.18.5",
 		"@astrojs/check": "^0.9.12",
-		"@kitschpatrol/chagent": "^0.9.0",
-		"@kitschpatrol/shared-config": "^8.15.0",
+		"@kitschpatrol/chagent": "^0.11.0",
+		"@kitschpatrol/shared-config": "^8.16.0",
 		"@types/estree": "^1.0.11",
 		"@types/node": "~24.13.6",
 		"@types/unist": "^3.0.3",
-		"astro": "^7.4.14",
+		"astro": "^7.5.5",
 		"bumpp": "^12.3.0",
-		"modern-web-guidance": "^1.0.3",
+		"modern-web-guidance": "^1.0.5",
 		"node-addon-api": "^8.9.2",
-		"node-gyp": "^13.1.0",
+		"node-gyp": "^13.2.0",
 		"publint": "^0.3.25",
 		"remark-parse": "^11.0.0",
 		"shx": "^0.4.0",
-		"tsdown": "^0.23.8",
+		"tsdown": "^0.23.13",
 		"typescript": "~6.0.3",
 		"vitest": "^5.1.2"
 	},
 	"peerDependencies": {
-		"astro": "^7.4.7"
+		"astro": "^7.5.0"
 	},
 	"peerDependenciesMeta": {
 		"astro": {
 			"optional": true
 		}
 	},
-	"packageManager": "pnpm@12.26.0",
+	"packageManager": "pnpm@12.31.0",
 	"engines": {
 		"node": "^24.16.0 || >=26.3.0"
 	}

@@ -88,8 +88,8 @@ function toPascalCase(string_: string): string {
  * Normalize a component path for use in an ESM import statement.
  *
  * - Virtual modules and aliases are passed through as-is.
- * - Bare paths like `src/components/Foo.astro` get a leading `/` so Vite resolves
- *   them from the project root.
+ * - Bare paths like `src/components/Foo.astro` get a leading `/` so Vite
+ *   resolves them from the project root.
  */
 function resolveImportPath(path: string): string {
 	return path.includes(':') ||
